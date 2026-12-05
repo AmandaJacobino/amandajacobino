@@ -71,6 +71,7 @@ Engenharia de prompts (Zero-shot · Few-shot · RAG) · Desenvolvimento de agent
 
 | Projeto | Descrição | Stack | Links |
 |---|---|---|---|
+| **Navegador Custom** | Navegador leve e pessoal em Electron, com interface própria de abas e navegação; estudo de como navegadores funcionam | Electron · JavaScript | [GitHub](https://github.com/AmandaJacobino/navegador-custom) |
 | **HT Estética Automotiva** | Landing page para empresa de estética automotiva em Sorocaba/SP | React · TypeScript · Tailwind CSS | [GitHub](https://github.com/AmandaJacobino/ht-estetica-automotiva) · [Live](https://ht-estetica-automotiva.vercel.app) |
 | **Natalia Credidio Studio** | Landing page para estúdio de beleza com galeria e agendamento via WhatsApp | TypeScript · JavaScript · CSS | [GitHub](https://github.com/AmandaJacobino/nathalia-studio) |
 | **Wesley Souza Tattoo** | Site para tatuador com portfólio de trabalhos e apresentação de estilos | Next.js · React · Tailwind CSS | [GitHub](https://github.com/seeyou-sites/wesleysouza-tattoo) · [Live](https://wesleysouza-tattoo.vercel.app) |
