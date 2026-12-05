@@ -72,10 +72,10 @@ export function Hero() {
 
             <motion.div variants={itemVariants} className="flex flex-wrap items-center gap-4">
               <a
-                href="#projetos"
+                href="#estudos"
                 className="group flex items-center gap-2 text-sm font-medium text-foreground border border-foreground px-6 py-3 rounded-full hover:bg-foreground hover:text-background transition-all duration-300"
               >
-                Ver Projetos
+                Ver estudos de caso
                 <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
               </a>
               <a

@@ -3,8 +3,9 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { Menu, X, Linkedin } from 'lucide-react'
 
 const navLinks = [
-  { label: 'Projetos', href: '#projetos' },
+  { label: 'Estudos de caso', href: '#estudos' },
   { label: 'Habilidades', href: '#habilidades' },
+  { label: 'Projetos', href: '#projetos' },
   { label: 'Sobre', href: '#sobre' },
   { label: 'Contato', href: '#contato' },
 ]
