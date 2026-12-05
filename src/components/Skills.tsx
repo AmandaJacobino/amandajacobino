@@ -1,15 +1,15 @@
 import { motion } from 'framer-motion'
-import { Bot, Plug, Map, Monitor, Server, Code2 } from 'lucide-react'
+import { Search, PenTool, Layers, Monitor, Bot, Plug } from 'lucide-react'
 import { skills } from '../data/skills'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const iconMap: Record<string, React.ElementType> = {
+  Search,
+  PenTool,
+  Layers,
+  Monitor,
   Bot,
   Plug,
-  Map,
-  Monitor,
-  Server,
-  Code2,
 }
 
 const containerVariants = {
