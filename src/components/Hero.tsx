@@ -52,7 +52,7 @@ export function Hero() {
               variants={itemVariants}
               className="text-xs tracking-[0.3em] text-muted uppercase mb-6"
             >
-              Desenvolvedora Jr. Full Stack
+              Product Designer · Front-end
             </motion.p>
 
             <motion.h1
