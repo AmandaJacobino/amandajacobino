@@ -27,7 +27,7 @@ export function Navbar() {
       }`}
       initial={{ y: -80, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.6, delay: 1.8, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ duration: 0.6, delay: 0.5, ease: [0.22, 1, 0.36, 1] }}
     >
       <nav className="mx-auto max-w-6xl px-6 py-5 flex items-center justify-between">
         <a href="#" className="text-base font-light text-foreground hover:text-accent transition-colors">

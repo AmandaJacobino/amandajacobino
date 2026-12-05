@@ -12,7 +12,7 @@ const techStack = [
 const leftVariants = {
   hidden: {},
   visible: {
-    transition: { staggerChildren: 0.1, delayChildren: 1.8 },
+    transition: { staggerChildren: 0.1, delayChildren: 0.5 },
   },
 }
 
@@ -32,7 +32,7 @@ const tagVariants = {
     opacity: 1,
     transition: {
       duration: 0.6,
-      delay: 1.8 + i * 0.08,
+      delay: 0.5 + i * 0.08,
       ease: [0.22, 1, 0.36, 1],
     },
   }),
@@ -115,7 +115,7 @@ export function Hero() {
                     className="h-px bg-border group-hover:bg-accent/40 transition-colors duration-300 flex-1 origin-left"
                     initial={{ scaleX: 0 }}
                     animate={isInView ? { scaleX: 1 } : { scaleX: 0 }}
-                    transition={{ duration: 0.5, delay: 1.8 + i * 0.08 + 0.2 }}
+                    transition={{ duration: 0.5, delay: 0.5 + i * 0.08 + 0.2 }}
                   />
                 </motion.li>
               ))}
@@ -126,7 +126,7 @@ export function Hero() {
               className="text-xs tracking-[0.25em] text-muted uppercase text-right mt-8"
               initial={{ opacity: 0 }}
               animate={isInView ? { opacity: 1 } : { opacity: 0 }}
-              transition={{ delay: 2.8, duration: 0.6 }}
+              transition={{ delay: 1.4, duration: 0.6 }}
             >
               Role para explorar ↓
             </motion.p>
