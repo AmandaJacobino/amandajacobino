@@ -4,7 +4,7 @@ import { Menu, X, Linkedin } from 'lucide-react'
 
 const navLinks = [
   { label: 'Projetos', href: '#projetos' },
-  { label: 'Serviços', href: '#servicos' },
+  { label: 'Habilidades', href: '#habilidades' },
   { label: 'Sobre', href: '#sobre' },
   { label: 'Contato', href: '#contato' },
 ]

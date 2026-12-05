@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { Bot, Plug, Map, Monitor, Server, Code2 } from 'lucide-react'
-import { services } from '../data/services'
+import { skills } from '../data/skills'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const iconMap: Record<string, React.ElementType> = {
@@ -26,13 +26,13 @@ const itemVariants = {
   },
 }
 
-export function Services() {
+export function Skills() {
   const [ref, controls] = useScrollReveal()
 
   return (
-    <section id="servicos" className="py-32 px-6 bg-black">
+    <section id="habilidades" className="py-32 px-6 bg-black">
       <div className="mx-auto max-w-6xl">
-        <SectionHeader label="Serviços" />
+        <SectionHeader label="Habilidades" />
 
         <motion.div
           ref={ref}
@@ -41,11 +41,11 @@ export function Services() {
           animate={controls}
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"
         >
-          {services.map((service) => {
-            const Icon = iconMap[service.icon]
+          {skills.map((skill) => {
+            const Icon = iconMap[skill.icon]
             return (
               <motion.div
-                key={service.id}
+                key={skill.id}
                 variants={itemVariants}
                 className="group p-6 border border-border hover:border-accent/30 transition-colors duration-300 rounded-sm"
               >
@@ -53,10 +53,10 @@ export function Services() {
                   <Icon size={18} className="text-muted group-hover:text-foreground transition-colors duration-300" />
                 </div>
                 <h3 className="text-sm font-medium text-foreground mb-2">
-                  {service.title}
+                  {skill.title}
                 </h3>
                 <p className="text-sm text-muted leading-relaxed">
-                  {service.description}
+                  {skill.description}
                 </p>
               </motion.div>
             )

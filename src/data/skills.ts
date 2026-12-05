@@ -1,11 +1,11 @@
-export interface Service {
+export interface Skill {
   id: number
   title: string
   description: string
   icon: string
 }
 
-export const services: Service[] = [
+export const skills: Skill[] = [
   {
     id: 1,
     title: 'Automação com IA',
