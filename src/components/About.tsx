@@ -46,15 +46,15 @@ export function About() {
             </h2>
 
             <p className="text-base text-muted leading-relaxed text-justify">
-              Sou desenvolvedora Full Stack, formada no curso de Análise e Desenvolvimento de Sistemas com experiência prática em React, Next.js, TypeScript, Node.js, Supabase, Tailwind CSS e automação com IA. Atuo como Analista de Suporte ao Cliente Jr na Stattus4, onde crio aplicações completas – do front-end responsivo à integração com APIs e geração de documentos PDF pixel-perfect.
+              Sou Product Designer com base sólida em front-end. Formada em Análise e Desenvolvimento de Sistemas, hoje atuo na Stattus4 em transição para Produto: converso com usuários, mapeio fluxos e transformo necessidades em soluções. Quando preciso, construo eu mesma as interfaces, com React e TypeScript.
             </p>
 
             <p className="text-base text-muted leading-relaxed text-justify">
-              Tenho domínio em engenharia de prompts (zero-shot, few-shot, RAG, etc.) e desenvolvimento de agentes de IA. Fui 1º lugar individual no Bootcamp de IA da Stattus4, com um agente autônomo para detecção e correção de bugs.
+              Também trabalho com IA aplicada a produtos: engenharia de prompts, RAG e agentes. Fui 1º lugar individual no Bootcamp de IA da Stattus4, com um agente autônomo para detecção e correção de bugs.
             </p>
 
             <p className="text-base text-muted leading-relaxed text-justify">
-              Também desenvolvo landing pages para negócios locais, sempre pensando em SEO, design responsivo e conversão. Adoro unir lógica, criatividade e tecnologia para resolver problemas reais.
+              Gosto de entender o problema antes de desenhar a solução. Por isso aplico o processo completo de produto (discovery, hipóteses, métricas e prototipação) nos meus projetos, documentados nos estudos de caso.
             </p>
 
             <p className="text-xs text-muted/60 leading-relaxed">

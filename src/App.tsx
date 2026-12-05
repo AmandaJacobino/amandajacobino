@@ -3,8 +3,9 @@ import { AnimatePresence } from 'framer-motion'
 import { LoadingScreen } from './components/LoadingScreen'
 import { Navbar } from './components/Navbar'
 import { Hero } from './components/Hero'
+import { CaseStudies } from './components/CaseStudies'
 import { Projects } from './components/Projects'
-import { Services } from './components/Services'
+import { Skills } from './components/Skills'
 import { About } from './components/About'
 import { Contact } from './components/Contact'
 import { Footer } from './components/Footer'
@@ -13,7 +14,7 @@ export default function App() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    const timer = setTimeout(() => setLoading(false), 1600)
+    const timer = setTimeout(() => setLoading(false), 900)
     return () => clearTimeout(timer)
   }, [])
 
@@ -28,8 +29,9 @@ export default function App() {
           <Navbar />
           <main>
             <Hero />
+            <CaseStudies />
+            <Skills />
             <Projects />
-            <Services />
             <About />
             <Contact />
           </main>

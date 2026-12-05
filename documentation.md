@@ -2,7 +2,7 @@
 
 ## Visão Geral
 
-Site de portfólio pessoal single-page desenvolvido com React 18 + TypeScript + Vite 5. Design minimalista em preto e branco com animações via Framer Motion. Publicado via Vercel.
+Site de portfólio pessoal single-page desenvolvido com React 18 + TypeScript + Vite 5. Design minimalista em preto e branco com animações via Framer Motion. Publicado no GitHub Pages (`.github/workflows/deploy.yml`, base `/amandajacobino/`).
 
 ---
 
@@ -23,25 +23,28 @@ Site de portfólio pessoal single-page desenvolvido com React 18 + TypeScript + 
 ## Estrutura de Arquivos
 
 ```
-portifolio/
+amandajacobino/
 ├── public/
 │   └── images/
 │       ├── photo-about.webp       # Foto da seção About
-│       ├── ht-estetica.png        # Screenshot do projeto HT Estética
-│       └── nathalia-studio.png    # Screenshot do projeto Natalia Studio
+│       ├── ht-estetica-automotiva.png  # Screenshot do projeto HT Estética
+│       ├── natalia-studio.png          # Screenshot do projeto Natalia Studio
+│       └── wesley-tattoo.png           # Screenshot do projeto Wesley Tattoo
 ├── src/
 │   ├── components/
 │   │   ├── Navbar.tsx
 │   │   ├── Hero.tsx
+│   │   ├── CaseStudies.tsx
+│   │   ├── Skills.tsx
 │   │   ├── Projects.tsx
-│   │   ├── Services.tsx
 │   │   ├── About.tsx
 │   │   ├── Contact.tsx
 │   │   ├── Footer.tsx
 │   │   └── LoadingScreen.tsx
 │   ├── data/
-│   │   ├── projects.ts            # Dados dos projetos
-│   │   └── services.ts            # Dados dos serviços
+│   │   ├── caseStudies.ts         # Dados dos estudos de caso
+│   │   ├── skills.ts              # Dados das habilidades
+│   │   └── projects.ts            # Dados dos projetos
 │   ├── hooks/
 │   │   └── useScrollReveal.ts     # Hook de animação por scroll
 │   ├── App.tsx
@@ -74,8 +77,9 @@ Definidos em `tailwind.config.ts`:
 
 ```
 Hero        → background (#0a0a0a)   preto
+CaseStudies → bg-white               branco
+Skills      → bg-black               preto
 Projects    → bg-white               branco
-Services    → bg-black               preto
 About       → background (#0a0a0a)   preto
 Contact     → bg-white               branco
 Footer      → background (#0a0a0a)   preto
@@ -89,20 +93,27 @@ Footer      → background (#0a0a0a)   preto
 
 - Fixa no topo com `position: fixed` e `z-40`
 - Ao rolar 20px aplica `backdrop-blur-md` + borda inferior via estado `scrolled`
-- Links de navegação: Projetos · Serviços · Sobre · Contato
-- Botão CTA "Orçamento" com ícone SVG do WhatsApp e cor `#25D366`
+- Links de navegação: Estudos de caso · Habilidades · Projetos · Sobre · Contato
+- Botão CTA "LinkedIn" com ícone Lucide
 - Mobile: menu hamburger com `AnimatePresence` para animação de entrada/saída
-- Animação de entrada: slide de cima com `delay: 1.8s` (sincronizado com Hero)
+- Animação de entrada: slide de cima com `delay: 0.5s` (sincronizado com Hero; a tela de carregamento dura 900 ms)
 
 ### Hero (`src/components/Hero.tsx`)
 
 - Grid 2 colunas (`grid-cols-1 lg:grid-cols-2`)
-- **Coluna esquerda:** subtítulo + nome em `text-9xl font-light` + dois botões com bordas arredondadas
-- **Coluna direita:** lista numerada de tecnologias (`TypeScript, JavaScript, CSS, Tailwind, Python, SQL`) com linha horizontal animada, hover `whileHover={{ x: 6 }}` e texto "Role para explorar ↓"
-- Animações com `staggerChildren` e `delayChildren: 1.8` — todas as entradas da página sincronizadas
+- **Coluna esquerda:** subtítulo "Product Designer · Front-end" + nome em `text-9xl font-light` + dois botões com bordas arredondadas
+- **Coluna direita:** lista numerada de competências (discovery, UX/UI no Figma, fluxos, front-end, IA) com linha horizontal animada, hover `whileHover={{ x: 6 }}` e texto "Role para explorar ↓"
+- Animações com `staggerChildren` e `delayChildren: 0.5` — todas as entradas da página sincronizadas
+
+### CaseStudies (`src/components/CaseStudies.tsx`)
+
+- Seção branca (`bg-white`), âncora `#estudos`, grid 2 colunas
+- Cards com contexto, resumo, etapas do processo e selo "Em construção"; viram link quando `status: 'publicado'` e `link` existem
+- Dados em `src/data/caseStudies.ts`
 
 ### Projects (`src/components/Projects.tsx`)
 
+- Rótulo "Também construo" (trabalhos de front-end)
 - Seção branca (`bg-white`) com grid 2 colunas
 - Cards com imagem `aspect-video` e efeito float no hover (`-translate-y-3`)
 - Placeholder cinza quando não há imagem
@@ -116,23 +127,24 @@ Footer      → background (#0a0a0a)   preto
 |---|---|---|
 | HT Estética Automotiva | React 18, TypeScript, Vite, Tailwind CSS | GitHub + live |
 | Natalia Credidio Studio | TypeScript, JavaScript, CSS | GitHub |
+| Wesley Souza Tattoo | Next.js, React, Tailwind CSS | GitHub + live |
 
-### Services (`src/components/Services.tsx`)
+### Skills (`src/components/Skills.tsx`)
 
-- Seção preta (`bg-black`) com grid 3 colunas (`sm:grid-cols-2 lg:grid-cols-3`)
+- Seção preta (`bg-black`), âncora `#habilidades`, grid 3 colunas (`sm:grid-cols-2 lg:grid-cols-3`)
 - Cards com ícone Lucide, hover na borda com `accent/30`
-- Dados em `src/data/services.ts`
+- Dados em `src/data/skills.ts`
 
-**Serviços cadastrados:**
+**Habilidades cadastradas:**
 
-| Serviço | Ícone |
+| Habilidade | Ícone |
 |---|---|
-| Automação com IA | Bot |
-| Integrações de API | Plug |
-| Sitemap & SEO | Map |
-| Desenvolvimento Front-end | Monitor |
-| Desenvolvimento Back-end | Server |
-| Google Apps Script | Code2 |
+| Discovery e pesquisa | Search |
+| UX/UI e prototipação | PenTool |
+| Design systems | Layers |
+| Front-end | Monitor |
+| IA aplicada a produtos | Bot |
+| Integrações e automação | Plug |
 
 ### About (`src/components/About.tsx`)
 
@@ -231,3 +243,4 @@ npm run lint      # ESLint
 | `feat/services` | Seção Services com Google Apps Script |
 | `feat/about` | Seção About com bio real e foto |
 | `feat/contact-updates` | Seção Contact com links reais e layout 2 colunas |
+| `feat/product-design-repositioning` | Reposicionamento para Product Design: estudos de caso, habilidades, Open Graph e README |

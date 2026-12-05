@@ -68,14 +68,14 @@ export function Contact() {
               variants={itemVariants}
               className="text-3xl font-light text-gray-900 mb-4"
             >
-              Vamos construir algo incrível?!
+              Vamos conversar?
             </motion.h2>
 
             <motion.p
               variants={itemVariants}
               className="text-sm text-gray-500 leading-relaxed text-justify"
             >
-              Disponível para freelance, projetos e oportunidades. Entre em contato pelo canal de sua preferência.
+              Aberta a oportunidades em Product Design e UX/UI, no Brasil ou remotas. Me chame pelo canal que preferir.
             </motion.p>
           </div>
 

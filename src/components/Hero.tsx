@@ -1,12 +1,18 @@
 import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 
-const techStack = ['TypeScript', 'JavaScript', 'CSS', 'Tailwind', 'Python', 'SQL']
+const techStack = [
+  'Discovery e pesquisa com usuários',
+  'UX/UI e prototipação no Figma',
+  'Fluxos e arquitetura da informação',
+  'Front-end com React e TypeScript',
+  'IA aplicada a produtos',
+]
 
 const leftVariants = {
   hidden: {},
   visible: {
-    transition: { staggerChildren: 0.1, delayChildren: 1.8 },
+    transition: { staggerChildren: 0.1, delayChildren: 0.5 },
   },
 }
 
@@ -26,7 +32,7 @@ const tagVariants = {
     opacity: 1,
     transition: {
       duration: 0.6,
-      delay: 1.8 + i * 0.08,
+      delay: 0.5 + i * 0.08,
       ease: [0.22, 1, 0.36, 1],
     },
   }),
@@ -52,7 +58,7 @@ export function Hero() {
               variants={itemVariants}
               className="text-xs tracking-[0.3em] text-muted uppercase mb-6"
             >
-              Desenvolvedora Jr. Full Stack
+              Product Designer · Front-end
             </motion.p>
 
             <motion.h1
@@ -66,10 +72,10 @@ export function Hero() {
 
             <motion.div variants={itemVariants} className="flex flex-wrap items-center gap-4">
               <a
-                href="#projetos"
+                href="#estudos"
                 className="group flex items-center gap-2 text-sm font-medium text-foreground border border-foreground px-6 py-3 rounded-full hover:bg-foreground hover:text-background transition-all duration-300"
               >
-                Ver Projetos
+                Ver estudos de caso
                 <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
               </a>
               <a
@@ -109,7 +115,7 @@ export function Hero() {
                     className="h-px bg-border group-hover:bg-accent/40 transition-colors duration-300 flex-1 origin-left"
                     initial={{ scaleX: 0 }}
                     animate={isInView ? { scaleX: 1 } : { scaleX: 0 }}
-                    transition={{ duration: 0.5, delay: 1.8 + i * 0.08 + 0.2 }}
+                    transition={{ duration: 0.5, delay: 0.5 + i * 0.08 + 0.2 }}
                   />
                 </motion.li>
               ))}
@@ -120,7 +126,7 @@ export function Hero() {
               className="text-xs tracking-[0.25em] text-muted uppercase text-right mt-8"
               initial={{ opacity: 0 }}
               animate={isInView ? { opacity: 1 } : { opacity: 0 }}
-              transition={{ delay: 2.8, duration: 0.6 }}
+              transition={{ delay: 1.4, duration: 0.6 }}
             >
               Role para explorar ↓
             </motion.p>
