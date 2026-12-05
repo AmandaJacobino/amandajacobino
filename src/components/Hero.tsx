@@ -1,7 +1,13 @@
 import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 
-const techStack = ['TypeScript', 'JavaScript', 'CSS', 'Tailwind', 'Python', 'SQL']
+const techStack = [
+  'Discovery e pesquisa com usuários',
+  'UX/UI e prototipação no Figma',
+  'Fluxos e arquitetura da informação',
+  'Front-end com React e TypeScript',
+  'IA aplicada a produtos',
+]
 
 const leftVariants = {
   hidden: {},
