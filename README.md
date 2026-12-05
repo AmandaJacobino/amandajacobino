@@ -1,17 +1,35 @@
 # Amanda Jacobino
 
-Desenvolvedora Full Stack formada em Análise e Desenvolvimento de Sistemas. Atuo como Analista de Suporte ao Cliente Jr na Stattus4, onde crio aplicações completas — do front-end responsivo à integração com APIs e geração de documentos PDF pixel-perfect. Tenho domínio em engenharia de prompts e desenvolvimento de agentes de IA, sendo 1º lugar individual no Bootcamp de IA da Stattus4. Também desenvolvo landing pages para negócios locais, com foco em SEO, design responsivo e conversão. Localizada em Sorocaba, SP.
+**Product Designer · Front-end**
+
+Product Designer com base sólida em front-end. Formada em Análise e Desenvolvimento de Sistemas, atuo na Stattus4 em transição para Produto: converso com usuários, mapeio fluxos e transformo necessidades em soluções. Quando preciso, construo eu mesma as interfaces. 1º lugar individual no Bootcamp de IA da Stattus4. Sorocaba, SP.
+
+**Portfólio:** [amandajacobino.github.io/amandajacobino](https://amandajacobino.github.io/amandajacobino/)
 
 ---
 
 ## Atuação atual
 
-- **Analista de Suporte ao Cliente Jr · Desenvolvedora** — Stattus4 (2024–presente)
-- Formada em **Análise e Desenvolvimento de Sistemas**
+- **Analista de Suporte ao Cliente Jr · Desenvolvimento e Produto** — Stattus4 (2024–presente)
+- Formada em **Análise e Desenvolvimento de Sistemas** (2026)
+
+---
+
+## O que eu faço
+
+- **Discovery e pesquisa:** entrevistas com usuários, síntese, hipóteses e métricas
+- **UX/UI e prototipação:** fluxos, wireframes e protótipos no Figma
+- **Design systems:** componentes que conectam o Figma ao código
+- **Front-end:** React, Next.js, TypeScript e Tailwind CSS
+- **IA aplicada a produtos:** engenharia de prompts, RAG e agentes
 
 ---
 
 ## Skills & Tecnologias
+
+**Design**
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 **Linguagens**
 
@@ -42,25 +60,21 @@ Engenharia de prompts (Zero-shot · Few-shot · RAG) · Desenvolvimento de agent
 
 ---
 
-## Projetos em destaque
+## Estudos de caso (em construção)
+
+| Estudo | Sobre |
+|---|---|
+| **Cofre pessoal** | App Android com IA que cruza metas, hábitos e finanças: discovery, hipóteses, decisões, protótipo no Figma e app construído |
+| **Ferramenta interna** (anonimizado) | Entrevistas com usuários internos de uma startup de tecnologia para orientar a solução |
+
+## Também construo
 
 | Projeto | Descrição | Stack | Links |
 |---|---|---|---|
 | **HT Estética Automotiva** | Landing page para empresa de estética automotiva em Sorocaba/SP | React · TypeScript · Tailwind CSS | [GitHub](https://github.com/AmandaJacobino/ht-estetica-automotiva) · [Live](https://ht-estetica-automotiva.vercel.app) |
 | **Natalia Credidio Studio** | Landing page para estúdio de beleza com galeria e agendamento via WhatsApp | TypeScript · JavaScript · CSS | [GitHub](https://github.com/AmandaJacobino/nathalia-studio) |
 | **Wesley Souza Tattoo** | Site para tatuador com portfólio de trabalhos e apresentação de estilos | Next.js · React · Tailwind CSS | [GitHub](https://github.com/seeyou-sites/wesleysouza-tattoo) · [Live](https://wesleysouza-tattoo.vercel.app) |
-| **Portfólio Pessoal** | Este portfólio — design minimalista com animações via Framer Motion | React · TypeScript · Vite | [GitHub](https://github.com/AmandaJacobino/portifolio) · [Live](https://amandajacobino.github.io/portifolio/) |
-
----
-
-## Serviços
-
-- Automação com IA
-- Integrações de API (REST · Webhooks)
-- Sitemap & SEO
-- Desenvolvimento Front-end (React · Next.js · Tailwind CSS)
-- Desenvolvimento Back-end (Node.js · Python · SQL)
-- Google Apps Script (automação de planilhas, Gmail, Drive e Forms)
+| **Portfólio pessoal** | Este portfólio, com animações em Framer Motion | React · TypeScript · Vite | [GitHub](https://github.com/AmandaJacobino/amandajacobino) · [Live](https://amandajacobino.github.io/amandajacobino/) |
 
 ---
 
@@ -69,7 +83,7 @@ Engenharia de prompts (Zero-shot · Few-shot · RAG) · Desenvolvimento de agent
 | Idioma | Nível |
 |---|---|
 | Português | Nativo |
-| Inglês | Intermediário — aulas de conversação em andamento |
+| Inglês | Comunicação no dia a dia — aulas semanais 100% em inglês |
 
 ---
 
