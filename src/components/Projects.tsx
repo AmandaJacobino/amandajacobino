@@ -23,7 +23,10 @@ export function Projects() {
   return (
     <section id="projetos" className="py-32 px-6 bg-white">
       <div className="mx-auto max-w-6xl">
-        <SectionHeader label="Projetos" />
+        <SectionHeader label="Também construo" />
+        <p className="text-sm text-gray-500 leading-relaxed max-w-2xl -mt-10 mb-16">
+          Sites que desenvolvi para negócios locais, do layout ao código publicado.
+        </p>
 
         <motion.div
           ref={ref}
