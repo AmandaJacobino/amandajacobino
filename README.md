@@ -65,7 +65,7 @@ Engenharia de prompts (Zero-shot · Few-shot · RAG) · Desenvolvimento de agent
 | Estudo | Sobre |
 |---|---|
 | **Cofre pessoal** | App Android com IA que cruza metas, hábitos e finanças: discovery, hipóteses, decisões, protótipo no Figma e app construído |
-| **Ferramenta interna** (anonimizado) | Entrevistas com usuários internos de uma startup de tecnologia para orientar a solução |
+| **Brasil Quest** | App para aprender história do Brasil no estilo de um jogo: trilhas por era, perguntas como batalhas, XP, ofensiva e ranking |
 
 ## Também construo
 

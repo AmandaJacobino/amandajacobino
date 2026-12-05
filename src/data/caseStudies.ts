@@ -22,11 +22,11 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     id: 2,
-    title: 'Ferramenta interna',
-    context: 'Startup de tecnologia · estudo anonimizado',
+    title: 'Brasil Quest',
+    context: 'App de ensino de história · projeto próprio',
     summary:
-      'Entrevistas com usuários internos para entender dores do dia a dia e orientar a solução, da pesquisa ao desenho da experiência.',
-    process: ['Entrevistas', 'Síntese', 'Fluxos', 'UX/UI'],
+      'Aprender história do Brasil no ritmo de um jogo: trilhas por era histórica, perguntas que viram batalhas, XP, ofensiva diária e ranking entre amigos.',
+    process: ['Discovery', 'Gamificação', 'Fluxos', 'UX/UI', 'React'],
     status: 'em-construcao',
   },
 ]
